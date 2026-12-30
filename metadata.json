@@ -1,0 +1,8 @@
+{
+  "name": "SULTAN AUTO RENDER v3",
+  "description": "Studio alur kerja berurutan untuk analisis Voice Over campuran Indonesia-Inggris tanpa batas durasi, deteksi jeda hening anti-terpotong, editor timestamp & waveform, penyusunan media dengan kontrol gerak kamera & keyframe per media (gambar & video), dan ekspor video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
